@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-obsidian text-white overflow-x-hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
